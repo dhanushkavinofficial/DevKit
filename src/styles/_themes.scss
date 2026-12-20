@@ -1,0 +1,20 @@
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-primary: #f87171;
+  --color-primary-hover: #ef4444;
+  --color-primary-light: #321b1b;
+
+  --color-background: #111827;
+  --color-surface: #1f2937;
+  --color-surface-hover: #374151;
+
+  --color-text-primary: #f9fafb;
+  --color-text-secondary: #d1d5db;
+  --color-text-muted: #9ca3af;
+
+  --color-border: #374151;
+
+  --shadow-sm: 0 1px 3px rgb(0 0 0 / 20%);
+  --shadow-md: 0 4px 12px rgb(0 0 0 / 30%);
+}
